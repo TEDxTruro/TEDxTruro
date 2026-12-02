@@ -158,12 +158,12 @@ document.addEventListener("DOMContentLoaded", function () {
         });
     }
 
-    // Speakers page collapsible year sections
+    // Speakers page collapsible year sections (2026, 2025): closed by default. The 2027 section above them is always open.
     const speakerSections = document.querySelectorAll("#speakers-landing-page .speakers");
-    speakerSections.forEach((section, index) => {
+    speakerSections.forEach((section) => {
         const heading = section.querySelector("h2");
         if (!heading) return;
-        setUpCollapsibleSection(heading, section, index === 0);
+        setUpCollapsibleSection(heading, section, false);
     });
 
     // Partners page: make the 2025 section collapsible based on its heading
