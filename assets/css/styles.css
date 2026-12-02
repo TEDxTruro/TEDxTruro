@@ -1353,3 +1353,13 @@ footer a {
         background-image: url("../images/2027/hero/ripples-hero-1-960.webp");
     }
 }
+
+/* Ripples 2027 event page: the supplied 2027 image (960 px on phones) */
+#events-image.events-image--2027 {
+    background-image: url("../images/2027/events/event-2027-1920.webp");
+}
+@media (max-width: 960px) {
+    #events-image.events-image--2027 {
+        background-image: url("../images/2027/events/event-2027-960.webp");
+    }
+}
