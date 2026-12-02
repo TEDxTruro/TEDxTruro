@@ -608,7 +608,15 @@ nav {
     width: 100%;
     margin-left: 0;
     margin-right: 0;
-    background-image: url("../images/scraped-images-TEMP/memorable-moments-9.webp");
+    /* 2027: the 2026 audience (DSC_0815) under a dark gradient so the heading stays readable */
+    background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.35) 40%, rgba(0, 0, 0, 0) 70%),
+        url("../images/2027/partner/partner-hero-0815-1920.webp");
+}
+@media (max-width: 960px) {
+    #apply-to-be-a-partner-landing-page #hero-image {
+        background-image: linear-gradient(to bottom, rgba(0, 0, 0, 0.72) 0%, rgba(0, 0, 0, 0.35) 40%, rgba(0, 0, 0, 0) 70%),
+            url("../images/2027/partner/partner-hero-0815-960.webp");
+    }
 }
 
 #hero-image h3 {
