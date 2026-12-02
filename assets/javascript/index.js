@@ -166,9 +166,13 @@ document.addEventListener("DOMContentLoaded", function () {
         setUpCollapsibleSection(heading, section, false);
     });
 
-    // Partners page: make the 2025 section collapsible based on its heading
+    // Partners page: 2027 always open; 2026 collapsible and open; 2025 collapsible and closed
     const partnersContainer = document.getElementById("partners-landing-page");
     if (partnersContainer) {
+        const heading2026 = partnersContainer.querySelector("#partners-2026");
+        const list2026 = document.getElementById("partners-2026-list");
+        setUpCollapsibleSection(heading2026, list2026, true);
+
         const heading = partnersContainer.querySelector("#partners-2025");
         const section = heading ? heading.nextElementSibling : null;
         if (heading && section && section.classList.contains("partner-section")) {

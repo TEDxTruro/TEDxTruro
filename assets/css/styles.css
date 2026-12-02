@@ -511,10 +511,12 @@ nav {
     display: none;
 }
 
-.partner-section.collapsed {
+.partner-section.collapsed,
+.partner-year.collapsed {
     display: none;
 }
 
+#partners-2026,
 #partners-2025 {
     cursor: pointer;
     display: flex;
@@ -524,6 +526,7 @@ nav {
     margin-right: 2rem;
 }
 
+#partners-2026::after,
 #partners-2025::after {
     content: "<";
     font-size: 2rem;
@@ -531,6 +534,7 @@ nav {
     font-weight: 300;
 }
 
+#partners-2026.collapsed::after,
 #partners-2025.collapsed::after {
     content: ">";
 }
@@ -591,6 +595,7 @@ nav {
         margin-bottom: 0;
     }
 
+    #partners-2026,
     #partners-2025 {
         margin-right: 0;
     }
