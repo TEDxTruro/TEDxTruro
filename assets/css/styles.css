@@ -137,7 +137,8 @@ nav {
     position: relative;
 }
 #hero-image {
-    background-image: url("../images/scraped-images-TEMP/tedx-hero-image.webp");
+    /* Ripples 2027 hero: the speaker line-up on the glow (option 1). A phone gets the 960 px copy (below). */
+    background-image: url("../images/2027/hero/ripples-hero-1-1920.webp");
     min-height: 100dvh;
     width: 100%;
     margin: 0;
@@ -1338,5 +1339,12 @@ footer a {
     }
     .tedxyouth-holding img {
         width: 80%;
+    }
+}
+
+/* Ripples 2027: the smaller hero for phones and small tablets */
+@media (max-width: 960px) {
+    #home #hero-image {
+        background-image: url("../images/2027/hero/ripples-hero-1-960.webp");
     }
 }

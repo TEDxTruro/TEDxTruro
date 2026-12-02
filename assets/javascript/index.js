@@ -29,6 +29,8 @@ document.addEventListener("DOMContentLoaded", function () {
         const prevBtn = document.querySelector(".slideshow-prev");
         const nextBtn = document.querySelector(".slideshow-next");
         let currentIndex = 0;
+        // The slideshow shows an image's larger copy (data-full) when it has one.
+        const fullSrc = (img) => img.dataset.full || img.src;
 
         const counter = document.createElement("div");
         counter.className = "slideshow-counter";
@@ -40,7 +42,7 @@ document.addEventListener("DOMContentLoaded", function () {
 
         function openModal(index) {
             currentIndex = index;
-            modalImg.src = images[currentIndex].src;
+            modalImg.src = fullSrc(images[currentIndex]);
             modal.classList.add("active");
             modal.style.display = "flex";
             updateCounter();
@@ -51,12 +53,12 @@ document.addEventListener("DOMContentLoaded", function () {
         }
         function showPrev() {
             currentIndex = (currentIndex - 1 + images.length) % images.length;
-            modalImg.src = images[currentIndex].src;
+            modalImg.src = fullSrc(images[currentIndex]);
             updateCounter();
         }
         function showNext() {
             currentIndex = (currentIndex + 1) % images.length;
-            modalImg.src = images[currentIndex].src;
+            modalImg.src = fullSrc(images[currentIndex]);
             updateCounter();
         }
 
