@@ -1368,6 +1368,13 @@ footer a {
 #events-image.events-image--2027 {
     background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
         url("../images/2027/events/event-2027-1920.webp");
+    /* Keep the speaker's head in view: "cover" + centre cropped her off on phones and clipped her head under the
+       fixed nav on wide screens. The photo (3:2, 1.5023) now covers the area below the 117 px nav, starts under it,
+       and sits 15% across so she stays in frame on narrow screens. The dark layer still covers everything. */
+    --events-2027-nav: 117px;
+    background-color: #050508;
+    background-size: 100% 100%, max(100vw, calc((100vh - var(--events-2027-nav)) * 1.5023)) auto;
+    background-position: 0 0, 15% var(--events-2027-nav);
 }
 #events-image.events-image--2027 h1,
 #events-image.events-image--2027 h2 {
@@ -1380,5 +1387,15 @@ footer a {
     #events-image.events-image--2027 {
         background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
             url("../images/2027/events/event-2027-960.webp");
+    }
+}
+/* Phones held sideways: too little height for the heading and her face, so the photo is enlarged (1920 px copy) and
+   anchored left, which puts her face to the right of "Ripples" */
+@media (orientation: landscape) and (max-height: 500px) {
+    #events-image.events-image--2027 {
+        background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+            url("../images/2027/events/event-2027-1920.webp");
+        background-size: 100% 100%, 160vw auto;
+        background-position: 0 0, 0% var(--events-2027-nav);
     }
 }
