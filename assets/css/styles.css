@@ -1362,12 +1362,22 @@ footer a {
     }
 }
 
-/* Ripples 2027 event page: the supplied 2027 image (960 px on phones) */
+/* Ripples 2027 event page: the supplied 2027 image (960 px on phones), darkened so the white heading reads over the
+   speaker's white dress */
 #events-image.events-image--2027 {
-    background-image: url("../images/2027/events/event-2027-1920.webp");
+    background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+        url("../images/2027/events/event-2027-1920.webp");
+}
+#events-image.events-image--2027 h1,
+#events-image.events-image--2027 h2 {
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+#events-image.events-image--2027 h2 {
+    font-size: max(3vw, 1.4rem);
 }
 @media (max-width: 960px) {
     #events-image.events-image--2027 {
-        background-image: url("../images/2027/events/event-2027-960.webp");
+        background-image: linear-gradient(rgba(0, 0, 0, 0.45), rgba(0, 0, 0, 0.45)),
+            url("../images/2027/events/event-2027-960.webp");
     }
 }
