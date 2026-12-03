@@ -1363,19 +1363,21 @@ footer a {
     }
 }
 
-/* Ripples 2027 on phones: "cover" on a tall screen blew the line-up up to two or three faces. The hero stays full
-   height with the fixed (parallax) background like desktop; only the image is zoomed out: the line-up sits at 125% of
-   the screen width along the bottom of the screen (a fixed background is sized and placed against the screen), with
-   the image's own top colour (the dark of the glow) above it. The button moves up beside the title, clear of the
-   faces. Desktop and tablets are unchanged. */
+/* Ripples 2027 on phones: "cover" on a tall screen blew the line-up up to two or three faces. Show the line-up at
+   125% of the screen width along the bottom of a shorter hero, fill the rest with the image's own top colour (the
+   dark of the glow) and lift the button up beside the title, clear of the faces. "fixed" is dropped here because it
+   sizes the image against the screen, not the hero. Desktop and tablets are unchanged. */
 @media (max-width: 700px) {
     #home #hero-image {
         /* The 16:9 image at 125% width is 70.3125vw tall; a 12vw fade over its top edge hides the join with the fill. */
         background-image: linear-gradient(#040008, rgba(4, 0, 8, 0)),
             url("../images/2027/hero/ripples-hero-1-960.webp");
+        background-attachment: scroll;
         background-color: #040008;
         background-size: 100% 12vw, 125% auto;
         background-position: left 0 bottom 58.3125vw, center bottom;
+        min-height: 70vh;
+        min-height: 70dvh;
     }
 
     #home #find-out-more-div {
