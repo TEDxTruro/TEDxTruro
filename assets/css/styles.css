@@ -753,34 +753,6 @@ nav {
     margin-bottom: 3rem;
 }
 
-/* Ripples 2027: on wide screens the upcoming event gets more presence than the past ones (bigger picture and title,
-   more room around it). Phones and the older listings are unchanged. */
-@media (min-width: 901px) {
-    #event-link-future {
-        max-width: min(1100px, 88vw);
-        gap: 3rem;
-        margin-top: 4rem;
-        margin-bottom: 6rem;
-    }
-
-    #event-link-future #event-img {
-        width: min(640px, 52vw);
-        max-width: none;
-    }
-
-    #event-link-future a:last-child {
-        flex: 1;
-        font-size: clamp(2.6rem, 3.4vw, 3.6rem);
-        line-height: 1.15;
-    }
-
-    /* logo on its own line above "2027 – Ripples", so the bigger title doesn't break mid-phrase */
-    #event-link-future a:last-child #home-about-h2-logo {
-        display: block;
-        margin: 0 auto 0.5rem;
-    }
-}
-
 /* ===========================
     EVENTS - FUTURE
     =========================== */
