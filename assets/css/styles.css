@@ -1341,6 +1341,9 @@ footer a {
     gap: 3rem;
     text-align: start;
 }
+.tedxyouth-holding strong {
+    font-weight: 600;
+}
 .tedxyouth-holding img {
     width: 30%;
     max-width: 420px;
