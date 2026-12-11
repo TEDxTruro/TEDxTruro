@@ -193,3 +193,14 @@ document.addEventListener("DOMContentLoaded", function () {
         setUpCollapsibleSection(heading, talks2025Container, false);
     }
 });
+
+// Speaker applications close at 23:59 on 28 December 2026 (UK time). After that, hide the Apply buttons
+// and show the "applications closed" lines, with no change to the site needed on the day.
+(function () {
+    var closesAt = Date.parse('2026-12-28T23:59:00Z');
+    if (isNaN(closesAt) || Date.now() < closesAt) return;
+    var open = document.querySelectorAll('[data-apply="open"]');
+    for (var i = 0; i < open.length; i++) open[i].style.display = 'none';
+    var closed = document.querySelectorAll('[data-apply="closed"]');
+    for (var j = 0; j < closed.length; j++) closed[j].hidden = false;
+})();
